@@ -127,7 +127,7 @@ manav-portfolio/
 2. Click **"Projects"** → **"Add Project"**
 3. Fill in title, description, tech stack, GitHub link, metrics
 4. Click **Publish**
-5. Your portfolio updates automatically ✅
+5. Your portfolio updates automatically 
 
 Same flow for research papers, achievements, and blog posts.
 
